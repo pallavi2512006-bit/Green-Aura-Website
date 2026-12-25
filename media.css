@@ -1,0 +1,65 @@
+/*-------Tablet Responsive------*/
+
+@media screen and (max-width: 900px) {
+
+
+    .content {
+        width: 100%;
+        height: auto;
+        font-size: 80%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .content h3 {
+        font-size: 250%;
+        font-weight: bold;
+    }
+
+
+}
+
+/*----------Mobile Responsive----------*/
+
+@media screen and (max-width: 630px) {
+
+    .logo img {
+        height: 45px;
+        width: 75px;
+    }
+
+    .content {
+        width: 100%;
+        
+        top: 0px;
+       
+    }
+
+    .content h3 {
+        font-size: 28px;
+    }
+
+    .content button {
+        font-size: 12px;
+        padding: 8px 14px;
+    }
+
+    .product {
+        padding: 25px 10px;
+    }
+
+    .plant-img {
+        height: 180px;
+    }
+
+    .instruct {
+        padding: 15px;
+    }
+
+    footer {
+        text-align: center;
+        font-size: 13px;
+    }
+}
